@@ -149,7 +149,7 @@
   <!-- Blog principale -->
   <url>
     <loc>https://www.sibaribonato.com/blog.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -429,7 +429,7 @@
   </url>
   <url>
     <loc>https://www.sibaribonato.com/sitemap-html.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -442,6 +442,12 @@
   <url>
     <loc>https://www.sibaribonato.com/blog/come-preparare-shooting-fotografico-aziendale.html</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.sibaribonato.com/blog/manuale-identita-visiva-pmi.html</loc>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
