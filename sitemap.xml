@@ -149,7 +149,7 @@
   <!-- Blog principale -->
   <url>
     <loc>https://www.sibaribonato.com/blog.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -429,7 +429,7 @@
   </url>
   <url>
     <loc>https://www.sibaribonato.com/sitemap-html.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -457,4 +457,5 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+<url><loc>https://www.sibaribonato.com/blog/meta-description-pmi-come-scriverla.html</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>
